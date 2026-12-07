@@ -13,3 +13,8 @@
 **/obj
 obj/
 .vs/
+
+# workspace build overlay
+bin/
+obj/
+/1.7/Assemblies/

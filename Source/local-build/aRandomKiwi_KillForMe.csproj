@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Workspace build overlay: compiles upstream's newest source tree (1.6) for RimWorld 1.7. -->
+  <PropertyGroup>
+    <AssemblyName>aRandomKiwi_KillForMe</AssemblyName>
+    <RootNamespace>aRandomKiwi.KFM</RootNamespace>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <UpstreamSource>..\1.6\aRandomKiwi_KillForMe\</UpstreamSource>
+    <ModStageExclude>$(ModRoot)1.0\**;$(ModRoot)1.1\**;$(ModRoot)1.2\**;$(ModRoot)1.3\**;$(ModRoot)1.4\**;$(ModRoot)1.5\**;$(ModRoot)1.6\Assemblies\**</ModStageExclude>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="$(UpstreamSource)**\*.cs" Exclude="$(UpstreamSource)Properties\**;$(UpstreamSource)obj\**;$(UpstreamSource)bin\**" />
+  </ItemGroup>
+</Project>
